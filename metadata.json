@@ -1,0 +1,5 @@
+{
+  "name": "GitGrade",
+  "description": "AI-powered GitHub repository analyzer that provides scores, summaries, and personalized roadmaps for developers.",
+  "requestFramePermissions": []
+}
