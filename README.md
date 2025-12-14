@@ -1,20 +1,39 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# GitGrade – AI GitHub Repository Evaluator
 
-# Run and deploy your AI Studio app
+## Problem Statement
+An AI system that evaluates a student’s GitHub repository and generates
+a score, summary, and personalized improvement roadmap.
 
-This contains everything you need to run your app locally.
+## Solution Overview
+This project uses Google AI Studio (Gemini) combined with GitHub repository
+metrics to simulate how a recruiter or mentor evaluates a developer’s work.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1f9c6arwQQW70__SOTQtHd58SkAynOMuJ
+## Tech Stack
+- Google AI Studio (Gemini 1.5 Flash)
+- Python
+- GitHub REST API
+- Streamlit
 
-## Run Locally
+## System Architecture
+User → UI → GitHub Analyzer → Gemini (AI Studio) → Evaluation Report
 
-**Prerequisites:**  Node.js
+## Features
+- GitHub repository analysis
+- AI-generated score & level
+- Mentor-style summary
+- Personalized improvement roadmap
+- Simple user-friendly UI
 
+## How It Works
+1. User enters GitHub repository URL
+2. System extracts repository metrics
+3. Metrics are injected into a structured Gemini prompt
+4. Gemini generates evaluation results
+5. Output is displayed in the UI
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Demo Video
+[Paste your public video link here]
+
+## How to Run Locally
+pip install -r requirements.txt  
+streamlit run app.py
