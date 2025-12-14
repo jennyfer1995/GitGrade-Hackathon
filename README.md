@@ -32,7 +32,7 @@ User → UI → GitHub Analyzer → Gemini (AI Studio) → Evaluation Report
 5. Output is displayed in the UI
 
 ## Demo Video
-[Paste your public video link here]
+[https://drive.google.com/file/d/14HCJxAvDTBttVTo2jMQyjQJuI7zgrDaQ/view?usp=sharing]
 
 ## How to Run Locally
 pip install -r requirements.txt  
